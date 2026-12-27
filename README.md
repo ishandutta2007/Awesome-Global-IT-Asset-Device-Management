@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel IT (formerly Hofy)](https://deel.com)**  
-
-  Global IT lifecycle platform handling international laptop procurement, custom MDM pre-configuration, cross-border delivery, repairs, and offboarding retrieval across 130+ countries.
-
-
-
-- **[Hofy](https://hofy.com)**  
-
-  Global remote work equipment and IT asset management service automating compliant device provisioning, home-office setup, inventory tracking, and global device recovery.
-
-
-
-- **[Firstbase](https://firstbase.com)**  
-
-  End-to-end physical IT operations platform enabling distributed companies to procure, deploy, track, maintain, and retrieve employee hardware worldwide.
-
-
-
-- **[GroWrk](https://growrk.com)**  
-
-  Global IT asset lifecycle management (ITALM) platform providing localized hardware sourcing, zero-touch MDM enrollment, warehouse storage, and international offboarding logistics.
-
-
-
-- **[Rippling IT Cloud](https://rippling.com)**  
-
-  HRIS-connected IT management suite automating global laptop ordering, zero-touch device setup, app provisioning, and remote lock/wipe during employee onboarding and offboarding.
-
-
-
-- **[Oomnitza](https://oomnitza.com)**  
-
-  Enterprise Technology Management (ETM) platform orchestrating the complete lifecycle of endpoints, SaaS licenses, cloud assets, and network gear across global IT stacks.
-
-
-
-- **[Kandji](https://kandji.com)**  
-
-  Apple-focused Mobile Device Management (MDM) and endpoint security platform offering zero-touch macOS/iOS deployment, automated OS patching, and CIS compliance templates.
-
-
-
-- **[Jamf Pro](https://jamf.com)**  
-
-  Enterprise Apple ecosystem management platform delivering zero-touch Automated Device Enrollment, self-service app catalogs, security remediation, and inventory reporting.
-
-
-
-- **[JumpCloud](https://jumpcloud.com)**  
-
-  Open directory platform unifying cross-platform MDM (macOS, Windows, Linux, iOS, Android), single sign-on (SSO), MFA, and automated patch management.
-
-
-
-- **[Electric](https://electric.ai)**  
-
-  Standardized IT management platform combining automated employee onboarding/offboarding, device provisioning, real-time IT support, and centralized hardware inventory.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Rippling IT Cloud](https://rippling.com)** | HRIS-connected IT management suite automating global laptop ordering, zero-touch device setup, app provisioning, and remote lock/wipe during onboarding and offboarding. | Core platform from **$8/employee/mo** + IT/MDM add-on modules (custom quote) | No free tier or self-serve trial (demo upon request; VC-backed startup promos occasionally available) | **$16.8B** valuation (~$1B+ ARR) |
+| **[Deel IT (formerly Hofy)](https://deel.com)** | Global IT lifecycle platform handling international laptop procurement, custom MDM pre-configuration, cross-border delivery, repairs, and offboarding retrieval across 130+ countries. | **$0/mo** base subscription (Essentials); Pro/MDM bundles from **~$49/user/mo** | **Free forever** Essentials plan ($0 base fee for global ordering & asset tracking; pay only for hardware/rentals) | **$12B** valuation (Deel) |
+| **[JumpCloud](https://jumpcloud.com)** | Open directory platform unifying cross-platform MDM (macOS, Windows, Linux, iOS, Android), single sign-on (SSO), MFA, and automated patch management. | À la carte modules from **$3/user/mo**; Device Management from **$9/user/mo** (annual) | **30-day free trial** with full platform access (legacy 10-user/10-device free tier discontinued for new accounts after Feb 2024) | **$2.62B** valuation (~$100M–$150M+ ARR) |
+| **[Jamf Pro](https://jamf.com)** | Enterprise Apple ecosystem management platform delivering zero-touch Automated Device Enrollment, self-service app catalogs, security remediation, and inventory reporting. | Jamf Now from **$4/device/mo**; Jamf for Mobile **$6.08/device/mo**; Jamf for Mac **$12.50/device/mo** (25-device min) | **14-day free trial** for Jamf Pro; **Jamf Now** free forever for up to **3 devices** | **$2.2B** valuation (~$690M TTM revenue) |
+| **[Electric](https://electric.ai)** | Standardized IT management platform combining automated employee onboarding/offboarding, device provisioning, real-time IT support, and centralized hardware inventory. | **$0/user/mo** (Free); Essentials **$10/user/mo**; Pro (with MDM) **$25/user/mo** | **Free forever** tier ($0/user/mo) for basic hardware visibility & asset tracking; no time-locked trial on paid plans | **$1B** valuation (~$75M+ ARR) |
+| **[Kandji](https://kandji.com)** | Apple-focused Mobile Device Management (MDM) and endpoint security platform offering zero-touch macOS/iOS deployment, automated OS patching, and CIS compliance templates. | Minimum annual contracts typically from **$5,000–$18,000+/yr** (varies by fleet size & modules) | **14-day free trial** for core Endpoint Management & Workforce Identity | **$850M** valuation (~$60M–$65M+ est. revenue) |
+| **[Firstbase](https://firstbase.com)** | End-to-end physical IT operations platform enabling distributed companies to procure, deploy, track, maintain, and retrieve employee hardware worldwide. | Platform fee typically **$30–$60/employee/mo** (+ separate hardware, shipping & storage fees) | No free tier or self-serve trial (scheduled vendor demo upon request) | **~$134M–$188M** est. valuation (~$27M est. revenue; acquired by AppDirect) |
+| **[Oomnitza](https://oomnitza.com)** | Enterprise Technology Management (ETM) platform orchestrating the complete lifecycle of endpoints, SaaS licenses, cloud assets, and network gear across global IT stacks. | Core platform license + per-asset volume tiers + implementation (no public list price) | No free tier or self-serve trial (tailored Proof of Concept / PoC with customer data upon request) | **~$100M** est. valuation (~$25M–$27M est. ARR) |
+| **[Hofy](https://hofy.com)** | Global remote work equipment and IT asset management service automating compliant device provisioning, home-office setup, inventory tracking, and global device recovery. | **$0/mo** base (under Deel IT Essentials); Pro/MDM bundles from **~$49/user/mo** | **Free forever** Essentials tier ($0 base fee; pay only for hardware/rentals) | **~$10M+** est. revenue ($17.6M raised; acquired by Deel in July 2024) |
+| **[GroWrk](https://growrk.com)** | Global IT asset lifecycle management (ITALM) platform providing localized hardware sourcing, zero-touch MDM enrollment, warehouse storage, and international offboarding logistics. | **$0/mo** (A La Carte); Flex plan from **$449/mo** + **$7–$10/seat/mo** | **Free forever** A La Carte platform access ($0/mo; pay only per equipment/logistics order) | **~$500K** raised (early-stage private; revenue undisclosed) |
 
 
 
