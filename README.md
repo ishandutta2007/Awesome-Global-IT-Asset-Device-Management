@@ -59,51 +59,51 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation, monitoring, and endpoint telemetry framework exposing macOS, Windows, and Linux device state as relational tables.
 
-- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Industry-standard open-source source-of-truth platform for modeling and documenting physical hardware racks, servers, network devices, IP addresses, and infrastructure assets.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Open-source security monitoring, endpoint detection, vulnerability management, and compliance platform providing real-time inventory and telemetry across global fleets.
 
-- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Premier open-source IT Asset Management (ITAM) system built on Laravel for tracking laptops, accessories, software licenses, checkout histories, depreciation, and QR/barcode labels.
 
-- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
+- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub_Stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
   Full-featured open-source remote computer management web server supporting cross-platform remote desktop, terminal access, file transfer, and Intel AMT hardware control.
 
-- **[FleetDM (Fleet)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[FleetDM (Fleet)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   Open-source device management and endpoint telemetry platform powered by osquery, offering cross-platform MDM (macOS, Windows, Linux), real-time vulnerability queries, and CIS compliance.
 
-- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Comprehensive open-source IT Asset Management and ITSM platform featuring automated network/agent hardware discovery, software inventory, financial contracts, and helpdesk ticketing.
 
-- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
+- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub_Stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
   Open-source remote monitoring and management (RMM) platform built with Django and Vue providing remote shell, patch management, automated scripts, and hardware alerts.
 
-- **[Foreman](https://github.com/theforeman/foreman)** [![GitHub stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
+- **[Foreman](https://github.com/theforeman/foreman)** [![GitHub_Stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
   Complete lifecycle management tool for physical and virtual servers, automating provisioning, configuration management, and fleet reporting at scale.
 
-- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
+- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
   High-performance, API-first open-source Apple MDM server written in Go for automating macOS and iOS device enrollment, profile installation, and remote wipe commands.
 
-- **[Ralph (Allegro)](https://github.com/allegro/ralph)** [![GitHub stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
+- **[Ralph (Allegro)](https://github.com/allegro/ralph)** [![GitHub_Stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
   Full-featured open-source Asset Management, DCIM, and CMDB system tracking hardware lifecycle states, warranties, warehouse stock, and employee assignments.
 
-- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers)  
+- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub_Stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers)  
   Open-source automated hardware and software inventory solution using lightweight cross-platform agents to scan global endpoints and push specs to a central server.
 
-- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
+- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub_Stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
   Minimalist, modular open-source Apple MDM protocol server engineered for scalable cloud-native macOS/iOS fleet management and webhook-driven automation.
 
-- **[Headwind MDM (hmdm)](https://github.com/h-mdm/hmdm-server)** [![GitHub stars](https://img.shields.io/github/stars/h-mdm/hmdm-server?style=social&color=white)](https://github.com/h-mdm/hmdm-server/stargazers)  
+- **[Headwind MDM (hmdm)](https://github.com/h-mdm/hmdm-server)** [![GitHub_Stars](https://img.shields.io/github/stars/h-mdm/hmdm-server?style=social&color=white)](https://github.com/h-mdm/hmdm-server/stargazers)  
   Open-source enterprise Mobile Device Management (MDM) platform for Android devices enabling kiosk mode, silent app installation, remote configuration, and fleet tracking.
 
-- **[GLPI Agent](https://github.com/glpi-project/glpi-agent)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi-agent?style=social&color=white)](https://github.com/glpi-project/glpi-agent/stargazers)  
+- **[GLPI Agent](https://github.com/glpi-project/glpi-agent)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi-agent?style=social&color=white)](https://github.com/glpi-project/glpi-agent/stargazers)  
   Cross-platform open-source inventory and software deployment agent collecting detailed BIOS, serial number, peripheral, and installed software data across distributed machines.
 
 ### 🧩 Additional Strong Open-Source Options
@@ -119,7 +119,7 @@ Sorted by GitHub star count (descending):
 ## 🤝 How to Contribute
 
 1. Fork the repo.
-2. Add your entry under the appropriate section in alphabetical order (SaaS) or with its GitHub star badge (Open-Source).
+2. Add your entry under the appropriate section in alphabetical order (SaaS) or with its GitHub Stars_Badge (Open-Source).
 3. Ensure descriptions are factual and link to official sites/repositories.
 4. Open a Pull Request!
 
@@ -145,4 +145,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚖️ Disclaimer
 
-This list is curated for informational purposes. Pricing, free tier limits, valuations, and open-source star counts change over time—always verify directly with the vendor or repository.
+This list is curated for informational purposes. Pricing, free tier limits, valuations, and open-source Stars_Counts change over time—always verify directly with the vendor or repository.
