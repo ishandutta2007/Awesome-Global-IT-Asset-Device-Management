@@ -1,46 +1,46 @@
-# Awesome-Global-IT-Asset-Device-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Global IT Asset & Device Management Banner" width="100%" />
+</p>
 
-## Top Global IT Asset & Device Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌐 Awesome Global IT Asset & Device Management
 
+**Curated List of Top SaaS Platforms & Open-Source GitHub Projects for Global IT Asset Management (ITAM), Mobile Device Management (MDM), Hardware Procurement, Endpoint Telemetry & Offboarding**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Last updated: December 2026*
 
-*Focused on Global Hardware Procurement, Zero-Touch MDM Provisioning, IT Asset Lifecycle (ITAM), Endpoint Telemetry & Offboarding Retrieval*  
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Global IT Asset & Device Management**. These solutions automate international laptop and hardware procurement, zero-touch device enrollment (MDM), cross-border shipping and customs, software license/asset inventory tracking (ITAM), endpoint security compliance, and global offboarding device retrieval across 130+ countries.
 
-**Last updated: December 2026**
+**Ideal for:** IT Administrators, SecOps Engineers, People Ops Teams, FinOps Leads, and Developers building sovereign, vendor-lock-in-free device lifecycle infrastructure.
 
+---
 
+## 📑 Table of Contents
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Global IT Asset & Device Management**. These platforms automate international hardware procurement, zero-touch device enrollment (MDM), cross-border shipping and customs, software license/asset inventory tracking (ITAM), endpoint security compliance, and global offboarding device retrieval across 130+ countries.
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚖️ Disclaimer](#️-disclaimer)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Examples** include Deel IT (formerly Hofy), Hofy, Firstbase, GroWrk, Rippling IT Cloud, Oomnitza, Kandji, Jamf Pro, JumpCloud, and Electric (the category leaders). 
+- **Estimated Market Size:** The global core **IT Asset Management (ITAM)** software market is valued at approximately **$1.8B–$2.2B** in 2025–2026 (growing at ~6% CAGR toward ~$3B by the early 2030s), while broader Software Asset Management (SAM) and cloud intelligence segments reach **$4.3B–$5.0B**, and physical **Hardware Asset Management (HAM)** exceeds **$30B**.
+- **Market Concentration:** The sector exhibits **medium concentration (moderately fragmented)**—a consolidated enterprise core dominated by major platform suites (ServiceNow, Microsoft, IBM, BMC) coexists with a **heavily fragmented long tail** of specialized SaaS lifecycle platforms, regional hardware logistics providers, Apple/cross-platform MDMs, and open-source ITAM/RMM tools.
 
+---
 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted IT Asset Management (ITAM), Mobile Device Management (MDM), osquery-based fleet visibility, remote endpoint management (RMM), and automated CMDB discovery — ideal for IT administrators, SecOps engineers, People Ops teams, and developers building sovereign, vendor-lock-in-free device lifecycle infrastructure.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,154 +55,94 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Hofy](https://hofy.com)** | Global remote work equipment and IT asset management service automating compliant device provisioning, home-office setup, inventory tracking, and global device recovery. | **$0/mo** base (under Deel IT Essentials); Pro/MDM bundles from **~$49/user/mo** | **Free forever** Essentials tier ($0 base fee; pay only for hardware/rentals) | **~$10M+** est. revenue ($17.6M raised; acquired by Deel in July 2024) |
 | **[GroWrk](https://growrk.com)** | Global IT asset lifecycle management (ITALM) platform providing localized hardware sourcing, zero-touch MDM enrollment, warehouse storage, and international offboarding logistics. | **$0/mo** (A La Carte); Flex plan from **$449/mo** + **$7–$10/seat/mo** | **Free forever** A La Carte platform access ($0/mo; pay only per equipment/logistics order) | **~$500K** raised (early-stage private; revenue undisclosed) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+  SQL-powered operating system instrumentation, monitoring, and endpoint telemetry framework exposing macOS, Windows, and Linux device state as relational tables.
 
-
-- **[Snipe-IT](https://github.com)**  
-
-  Premier open-source IT Asset Management (ITAM) system built on Laravel for tracking laptops, accessories, software licenses, checkout histories, depreciation, and QR/barcode labels.
-
-
-
-- **[FleetDM (Fleet)](https://github.com)**  
-
-  Open-source device management and endpoint telemetry platform powered by osquery, offering cross-platform MDM (macOS, Windows, Linux), real-time vulnerability queries, and CIS compliance.
-
-
-
-- **[GLPI](https://github.com)**  
-
-  Comprehensive open-source IT Asset Management and ITSM platform featuring automated network/agent hardware discovery, software inventory, financial contracts, and helpdesk ticketing.
-
-
-
-- **[NetBox](https://github.com)**  
-
+- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Industry-standard open-source source-of-truth platform for modeling and documenting physical hardware racks, servers, network devices, IP addresses, and infrastructure assets.
 
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Open-source security monitoring, endpoint detection, vulnerability management, and compliance platform providing real-time inventory and telemetry across global fleets.
 
+- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+  Premier open-source IT Asset Management (ITAM) system built on Laravel for tracking laptops, accessories, software licenses, checkout histories, depreciation, and QR/barcode labels.
 
-- **[Ralph (Allegro)](https://github.com)**  
-
-  Full-featured open-source Asset Management, DCIM, and CMDB system tracking hardware lifecycle states, warranties, warehouse stock, and employee assignments.
-
-
-
-- **[OCS Inventory NG](https://github.com)**  
-
-  Open-source automated hardware and software inventory solution using lightweight cross-platform agents to scan global endpoints and push specs to a central server.
-
-
-
-- **[FusionInventory / GLPI Agent](https://github.com)**  
-
-  Cross-platform open-source inventory and software deployment agent collecting detailed BIOS, serial number, peripheral, and installed software data across distributed machines.
-
-
-
-- **[Headwind MDM (hmdm)](https://github.com)**  
-
-  Open-source enterprise Mobile Device Management (MDM) platform for Android devices enabling kiosk mode, silent app installation, remote configuration, and fleet tracking.
-
-
-
-- **[MicroMDM](https://github.com)**  
-
-  High-performance, API-first open-source Apple MDM server written in Go for automating macOS and iOS device enrollment, profile installation, and remote wipe commands.
-
-
-
-- **[NanoMDM](https://github.com)**  
-
-  Minimalist, modular open-source Apple MDM protocol server engineered for scalable cloud-native macOS/iOS fleet management and webhook-driven automation.
-
-
-
-- **[Tactical RMM](https://github.com)**  
-
-  Open-source remote monitoring and management (RMM) platform built with Django and Vue providing remote shell, patch management, automated scripts, and hardware alerts.
-
-
-
-- **[MeshCentral](https://github.com)**  
-
+- **[MeshCentral](https://github.com/Ylianst/MeshCentral)** [![GitHub stars](https://img.shields.io/github/stars/Ylianst/MeshCentral?style=social&color=white)](https://github.com/Ylianst/MeshCentral/stargazers)  
   Full-featured open-source remote computer management web server supporting cross-platform remote desktop, terminal access, file transfer, and Intel AMT hardware control.
 
+- **[FleetDM (Fleet)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+  Open-source device management and endpoint telemetry platform powered by osquery, offering cross-platform MDM (macOS, Windows, Linux), real-time vulnerability queries, and CIS compliance.
 
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+  Comprehensive open-source IT Asset Management and ITSM platform featuring automated network/agent hardware discovery, software inventory, financial contracts, and helpdesk ticketing.
 
-- **[RustDesk](https://github.com)**  
+- **[Tactical RMM](https://github.com/amidaware/tacticalrmm)** [![GitHub stars](https://img.shields.io/github/stars/amidaware/tacticalrmm?style=social&color=white)](https://github.com/amidaware/tacticalrmm/stargazers)  
+  Open-source remote monitoring and management (RMM) platform built with Django and Vue providing remote shell, patch management, automated scripts, and hardware alerts.
 
-  Self-hosted open-source remote desktop and endpoint support client enabling IT teams to troubleshoot global employee laptops without third-party relay dependencies.
+- **[Foreman](https://github.com/theforeman/foreman)** [![GitHub stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
+  Complete lifecycle management tool for physical and virtual servers, automating provisioning, configuration management, and fleet reporting at scale.
 
+- **[MicroMDM](https://github.com/micromdm/micromdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/micromdm?style=social&color=white)](https://github.com/micromdm/micromdm/stargazers)  
+  High-performance, API-first open-source Apple MDM server written in Go for automating macOS and iOS device enrollment, profile installation, and remote wipe commands.
 
+- **[Ralph (Allegro)](https://github.com/allegro/ralph)** [![GitHub stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
+  Full-featured open-source Asset Management, DCIM, and CMDB system tracking hardware lifecycle states, warranties, warehouse stock, and employee assignments.
 
-- **[osquery](https://github.com)**  
+- **[OCS Inventory NG](https://github.com/OCSInventory-NG/OCSInventory-Server)** [![GitHub stars](https://img.shields.io/github/stars/OCSInventory-NG/OCSInventory-Server?style=social&color=white)](https://github.com/OCSInventory-NG/OCSInventory-Server/stargazers)  
+  Open-source automated hardware and software inventory solution using lightweight cross-platform agents to scan global endpoints and push specs to a central server.
 
-  Foundational open-source SQL-powered operating system instrumentation framework allowing IT and security teams to query hardware specs, disk encryption, and running processes across fleets.
+- **[NanoMDM](https://github.com/micromdm/nanomdm)** [![GitHub stars](https://img.shields.io/github/stars/micromdm/nanomdm?style=social&color=white)](https://github.com/micromdm/nanomdm/stargazers)  
+  Minimalist, modular open-source Apple MDM protocol server engineered for scalable cloud-native macOS/iOS fleet management and webhook-driven automation.
 
+- **[Headwind MDM (hmdm)](https://github.com/h-mdm/hmdm-server)** [![GitHub stars](https://img.shields.io/github/stars/h-mdm/hmdm-server?style=social&color=white)](https://github.com/h-mdm/hmdm-server/stargazers)  
+  Open-source enterprise Mobile Device Management (MDM) platform for Android devices enabling kiosk mode, silent app installation, remote configuration, and fleet tracking.
 
+- **[GLPI Agent](https://github.com/glpi-project/glpi-agent)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi-agent?style=social&color=white)](https://github.com/glpi-project/glpi-agent/stargazers)  
+  Cross-platform open-source inventory and software deployment agent collecting detailed BIOS, serial number, peripheral, and installed software data across distributed machines.
 
-- **[Velociraptor](https://github.com)**  
+### 🧩 Additional Strong Open-Source Options
 
-  Advanced open-source endpoint visibility, digital forensics, and incident response platform capable of collecting real-time hardware and software state across tens of thousands of hosts.
+- **[Ansible & SaltStack](https://github.com/ansible/ansible)** for agentless and agent-based declarative configuration management and software provisioning across global Linux/macOS/Windows fleets.
+- **[Eramba & CISO Assistant](https://github.com/intuitem/ciso-assistant-community)** for mapping endpoint encryption, patch SLAs, and asset disposal records to SOC 2 and ISO 27001 controls.
+- **[n8n](https://github.com/n8n-io/n8n)** for self-hosted workflow automation connecting HRIS onboarding/offboarding webhooks to Snipe-IT asset checkouts, FleetDM wipe commands, and courier shipping APIs.
 
+**Frameworks for building custom systems**: Combine **Snipe-IT** (hardware & license ITAM) with **FleetDM** (osquery telemetry & cross-platform MDM), **MeshCentral** (remote IT support), **Munki** (macOS app deployment), and **n8n** (HRIS-triggered onboarding/offboarding automation) for a complete, sovereign Global IT Asset & Device Management platform.
 
+---
 
-- **[Munki](https://github.com)**  
-
-  Battle-tested open-source macOS software deployment and self-service application portal automating silent installs, updates, and removals across global Mac fleets.
-
-
-
-- **[Sal (macOS Reporting)](https://github.com)**  
-
-  Open-source multi-tenant macOS reporting dashboard aggregating Munki, Facter, and MDM inventory telemetry into searchable fleet compliance views.
-
-
-
-- **[i-doit Open / CMDBuild](https://github.com)**  
-
-  Open-source Configuration Management Database (CMDB) and asset lifecycle platforms designed for modeling complex IT equipment relationships and maintenance workflows.
-
-
-
-- **[Homebox](https://github.com)**  
-
-  Fast, lightweight open-source inventory and asset organization system written in Go with QR code labeling, warranty tracking, and location hierarchies.
-
-
-
-- **[Authentik / Keycloak](https://github.com)**  
-
-  Open-source Identity Providers (IdP) paired with MDM and ITAM tools to automate SCIM/LDAP user provisioning, device trust policies, and joiner-mover-leaver offboarding.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Ansible & SaltStack](https://github.com)** for agentless and agent-based declarative configuration management and software provisioning across global Linux/macOS/Windows fleets.
-
-- **[Komga / LanSweeper Alternatives (`Device42` open connectors & `Nmap` scripts)](https://github.com)** for automated subnet scanning and office hardware discovery.
-
-- **[Eramba & CISO Assistant](https://github.com)** for mapping endpoint encryption, patch SLAs, and asset disposal records to SOC 2 and ISO 27001 controls.
-
-- **[n8n](https://github.com)** for self-hosted workflow automation connecting HRIS onboarding/offboarding webhooks to Snipe-IT asset checkouts, FleetDM wipe commands, and courier shipping APIs.
-
-- Many community **Apple Business Manager (ABM) DEP webhooks**, **Windows Autopilot provisioning scripts**, and **IT asset offboarding checklist repositories** on GitHub.
-
-
-
-**Frameworks for building custom systems**: Combine **Snipe-IT** (hardware & license ITAM) with **FleetDM** (osquery telemetry & cross-platform MDM), **MeshCentral / RustDesk** (remote IT support), **Munki** (macOS app deployment), and **n8n** (HRIS-triggered onboarding/offboarding automation) for a complete, sovereign Global IT Asset & Device Management platform.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
+2. Add your entry under the appropriate section in alphabetical order (SaaS) or with its GitHub star badge (Open-Source).
+3. Ensure descriptions are factual and link to official sites/repositories.
+4. Open a Pull Request!
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-IT-Asset-Device-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-IT-Asset-Device-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global IT Asset & Device Management**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your IT, SecOps, and People Ops peers
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚖️ Disclaimer
+
+This list is curated for informational purposes. Pricing, free tier limits, valuations, and open-source star counts change over time—always verify directly with the vendor or repository.

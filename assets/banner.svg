@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="850" height="220" rx="14" fill="url(#bgGrad)" />
+  <rect width="850" height="220" rx="14" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="150" cy="60" r="110" fill="url(#orb1)">
+    <animate attributeName="cx" values="150;220;150" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="60;90;60" dur="10s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="710" cy="160" r="120" fill="url(#orb2)">
+    <animate attributeName="cx" values="710;640;710" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;120;160" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Network / Device Lifecycle Nodes (Background Right) -->
+  <g opacity="0.45" stroke="#38bdf8" stroke-width="1.4" fill="none">
+    <path d="M 560 175 Q 640 120 720 155 T 810 85" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 600 45 Q 680 95 760 55" stroke="#818cf8" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" values="0;20" dur="3s" repeatCount="indefinite" />
+    </path>
+    <circle cx="560" cy="175" r="4" fill="#38bdf8">
+      <animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="720" cy="155" r="4" fill="#818cf8">
+      <animate attributeName="r" values="3;5.5;3" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="810" cy="85" r="4" fill="#c084fc">
+      <animate attributeName="r" values="3;6;3" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Accent Top Bar -->
+  <rect x="44" y="42" width="76" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="76;110;76" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <text x="44" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Awesome Global IT Asset &amp; Device Management
+  </text>
+  <text x="44" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#cbd5e1">
+    Hardware Procurement • Zero-Touch MDM • ITAM • Endpoint Telemetry • Global Offboarding
+  </text>
+
+  <!-- Foreground Pill Tags -->
+  <g transform="translate(44, 150)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="98" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+    <text x="49" y="17" text-anchor="middle" fill="#e0f2fe">SaaS Platforms</text>
+
+    <rect x="110" y="0" width="128" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-width="1" />
+    <text x="174" y="17" text-anchor="middle" fill="#e0e7ff">Open-Source ITAM</text>
+
+    <rect x="250" y="0" width="118" height="26" rx="13" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+    <text x="309" y="17" text-anchor="middle" fill="#f3e8ff">MDM &amp; Telemetry</text>
+  </g>
+</svg>
